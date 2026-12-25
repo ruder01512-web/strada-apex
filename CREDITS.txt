@@ -1,0 +1,6 @@
+Run: npm install, then npm run dev
+
+Base game: STRADA by Leonxlnx (MIT, see LICENSE) https://github.com/Leonxlnx/Strada
+BMW M4 model: Ricy, CC BY-NC 4.0 https://sketchfab.com/3d-models/2021-bmw-m4-competition-d3f07b471d9f4a2c9a2acf79d88a3645
+Challenger model: Ddiaz Design, CC BY-NC-SA 4.0 https://sketchfab.com/3d-models/2015-dodge-challenger-lbperformance-db846e9b985e4ae4934a5d9b6d1683f2
+Changes: models rescaled and repainted. Non-commercial use only because of the car licences.

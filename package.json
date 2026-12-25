@@ -1,0 +1,17 @@
+{
+  "name": "strada-apex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --open",
+    "build": "vite build --base=./"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
